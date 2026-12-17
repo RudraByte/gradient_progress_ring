@@ -4,6 +4,8 @@ description: >-
   smoothly between values, supports an indeterminate spinner, rounded caps,
   and a live center label.
 version: 0.1.0
+repository: https://github.com/RudraByte/gradient_process_ring
+issue_tracker: https://github.com/RudraByte/gradient_process_ring/issues
 topics:
   - progress
   - indicator
