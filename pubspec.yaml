@@ -1,0 +1,25 @@
+name: gradient_progress_ring
+description: >-
+  A circular progress indicator painted with a sweep gradient. Animates
+  smoothly between values, supports an indeterminate spinner, rounded caps,
+  and a live center label.
+version: 0.1.0
+topics:
+  - progress
+  - indicator
+  - gradient
+  - animation
+  - widget
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
